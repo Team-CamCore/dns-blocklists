@@ -1,5 +1,6 @@
 name: Publish CamCore DNS blocklist
 # Cron re-registered 21 Nov 2026 after the fork-disable trap (OPS-1528).
+# Cron re-registered 25 Dec 2026 after GitHub dropped the schedule again (CHG-590).
 
 on:
   push:
